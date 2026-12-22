@@ -1,0 +1,300 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>18.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{f2e03741-d1f9-486a-afe7-6a627509a45c}</ProjectGuid>
+    <RootNamespace>RF4Cheater</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+    <Manifest>
+      <EnableSegmentHeap>true</EnableSegmentHeap>
+    </Manifest>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+    <Manifest>
+      <EnableSegmentHeap>true</EnableSegmentHeap>
+    </Manifest>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+    <Manifest>
+      <EnableSegmentHeap>true</EnableSegmentHeap>
+    </Manifest>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalIncludeDirectories>$(ProjectDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+    <Manifest>
+      <EnableSegmentHeap>true</EnableSegmentHeap>
+    </Manifest>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClInclude Include="AttachIl2CppThread.h" />
+    <ClInclude Include="AutoReleaseState.h" />
+    <ClInclude Include="BiteProbeState.h" />
+    <ClInclude Include="CatchPassport.h" />
+    <ClInclude Include="CheatThreadProc.h" />
+    <ClInclude Include="CheatThreadState.h" />
+    <ClInclude Include="CursorControl.h" />
+    <ClInclude Include="DetachIl2CppThread.h" />
+    <ClInclude Include="DirectWriteStaticFloat.h" />
+    <ClInclude Include="DumpCatchBools.h" />
+    <ClInclude Include="DumpClassFields.h" />
+    <ClInclude Include="DumpClassMethods.h" />
+    <ClInclude Include="DumpObjectFields.h" />
+    <ClInclude Include="DumpObjectFieldValues.h" />
+    <ClInclude Include="FieldEntry.h" />
+    <ClInclude Include="FindClass.h" />
+    <ClInclude Include="FindImageByName.h" />
+    <ClInclude Include="FindMethodInfo.h" />
+    <ClInclude Include="FindStaticFieldsBase.h" />
+    <ClInclude Include="FisherFeatureState.h" />
+    <ClInclude Include="GameInFocus.h" />
+    <ClInclude Include="GameInputHook.h" />
+    <ClInclude Include="GetAssemblyCSharpImage.h" />
+    <ClInclude Include="GetClassFields.h" />
+    <ClInclude Include="GetMethodPointer.h" />
+    <ClInclude Include="GetModuleBase.h" />
+    <ClInclude Include="GetObjectName.h" />
+    <ClInclude Include="GetStaticFieldAddress.h" />
+    <ClInclude Include="GetTransformPosition.h" />
+    <ClInclude Include="HandleHotkeys.h" />
+    <ClInclude Include="HandleHotkeys2.h" />
+    <ClInclude Include="HandleHotkeys3.h" />
+    <ClInclude Include="HookedFisherFPSUpdate.h" />
+    <ClInclude Include="HookedFishingSetUpdate.h" />
+    <ClInclude Include="HookedFogUpdate.h" />
+    <ClInclude Include="HookedOnInvalidate.h" />
+    <ClInclude Include="HookState.h" />
+    <ClInclude Include="Il2CppApi.h" />
+    <ClInclude Include="Il2HooksetScan.h" />
+    <ClInclude Include="Il2HooksetState.h" />
+    <ClInclude Include="InitTransformIcalls.h" />
+    <ClInclude Include="InstallHookSlot.h" />
+    <ClInclude Include="InstallMethodSwapHook.h" />
+    <ClInclude Include="Logger.h" />
+    <ClInclude Include="MemHookState.h" />
+    <ClInclude Include="MenuState.h" />
+    <ClInclude Include="ModuleScanner.h" />
+    <ClInclude Include="OverlayWindow.h" />
+    <ClInclude Include="PatchVtableCopies.h" />
+    <ClInclude Include="ProbeOffsets.h" />
+    <ClInclude Include="ReadIl2CppString.h" />
+    <ClInclude Include="ReadStaticFloat.h" />
+    <ClInclude Include="ReadStaticU64.h" />
+    <ClInclude Include="RemoveHookSlot.h" />
+    <ClInclude Include="RemoveMethodSwapHook.h" />
+    <ClInclude Include="RestoreTweaks.h" />
+    <ClInclude Include="RodTable.h" />
+    <ClInclude Include="RunFieldTests.h" />
+    <ClInclude Include="SafeTweakWrite.h" />
+    <ClInclude Include="SehGetObjectClass.h" />
+    <ClInclude Include="SehReadFloatAt.h" />
+    <ClInclude Include="SehReadU64At.h" />
+    <ClInclude Include="SehWriteFloat.h" />
+    <ClInclude Include="SehWriteFloatAt.h" />
+    <ClInclude Include="SehWriteFloatRaw.h" />
+    <ClInclude Include="SehWriteU64.h" />
+    <ClInclude Include="SendGameCast.h" />
+    <ClInclude Include="SendGameKey.h" />
+    <ClInclude Include="SendGameMouse.h" />
+    <ClInclude Include="SpeciesNames.h" />
+    <ClInclude Include="StartCheatThread.h" />
+    <ClInclude Include="StopCheatThread.h" />
+    <ClInclude Include="ToHex.h" />
+    <ClInclude Include="TweakState.h" />
+    <ClInclude Include="VerifyDumpRva.h" />
+    <ClInclude Include="WriteStaticFloat.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="AttachIl2CppThread.cpp" />
+    <ClCompile Include="AutoReleaseState.cpp" />
+    <ClCompile Include="BiteProbeState.cpp" />
+    <ClCompile Include="CatchPassport.cpp" />
+    <ClCompile Include="CheatThreadProc.cpp" />
+    <ClCompile Include="CheatThreadState.cpp" />
+    <ClCompile Include="CursorControl.cpp" />
+    <ClCompile Include="DetachIl2CppThread.cpp" />
+    <ClCompile Include="DirectWriteStaticFloat.cpp" />
+    <ClCompile Include="dllmain.cpp" />
+    <ClCompile Include="DumpCatchBools.cpp" />
+    <ClCompile Include="DumpClassFields.cpp" />
+    <ClCompile Include="DumpClassMethods.cpp" />
+    <ClCompile Include="DumpObjectFields.cpp" />
+    <ClCompile Include="DumpObjectFieldValues.cpp" />
+    <ClCompile Include="FindClass.cpp" />
+    <ClCompile Include="FindImageByName.cpp" />
+    <ClCompile Include="FindMethodInfo.cpp" />
+    <ClCompile Include="FindStaticFieldsBase.cpp" />
+    <ClCompile Include="FisherFeatureState.cpp" />
+    <ClCompile Include="GameInFocus.cpp" />
+    <ClCompile Include="GameInputHook.cpp" />
+    <ClCompile Include="GetAssemblyCSharpImage.cpp" />
+    <ClCompile Include="GetClassFields.cpp" />
+    <ClCompile Include="GetMethodPointer.cpp" />
+    <ClCompile Include="GetModuleBase.cpp" />
+    <ClCompile Include="GetObjectName.cpp" />
+    <ClCompile Include="GetStaticFieldAddress.cpp" />
+    <ClCompile Include="GetTransformPosition.cpp" />
+    <ClCompile Include="HandleHotkeys.cpp" />
+    <ClCompile Include="HandleHotkeys2.cpp" />
+    <ClCompile Include="HandleHotkeys3.cpp" />
+    <ClCompile Include="HookedFisherFPSUpdate.cpp" />
+    <ClCompile Include="HookedFishingSetUpdate.cpp" />
+    <ClCompile Include="HookedFogUpdate.cpp" />
+    <ClCompile Include="HookedOnInvalidate.cpp" />
+    <ClCompile Include="HookState.cpp" />
+    <ClCompile Include="Il2CppApi.cpp" />
+    <ClCompile Include="Il2HooksetScan.cpp" />
+    <ClCompile Include="Il2HooksetState.cpp" />
+    <ClCompile Include="InitTransformIcalls.cpp" />
+    <ClCompile Include="InstallHookSlot.cpp" />
+    <ClCompile Include="InstallMethodSwapHook.cpp" />
+    <ClCompile Include="Logger.cpp" />
+    <ClCompile Include="MemHookState.cpp" />
+    <ClCompile Include="MenuState.cpp" />
+    <ClCompile Include="ModuleScanner.cpp" />
+    <ClCompile Include="OverlayWindow.cpp" />
+    <ClCompile Include="PatchVtableCopies.cpp" />
+    <ClCompile Include="ReadIl2CppString.cpp" />
+    <ClCompile Include="ReadStaticFloat.cpp" />
+    <ClCompile Include="ReadStaticU64.cpp" />
+    <ClCompile Include="RemoveHookSlot.cpp" />
+    <ClCompile Include="RemoveMethodSwapHook.cpp" />
+    <ClCompile Include="RestoreTweaks.cpp" />
+    <ClCompile Include="RodTable.cpp" />
+    <ClCompile Include="RunFieldTests.cpp" />
+    <ClCompile Include="SafeTweakWrite.cpp" />
+    <ClCompile Include="SehGetObjectClass.cpp" />
+    <ClCompile Include="SehReadFloatAt.cpp" />
+    <ClCompile Include="SehReadU64At.cpp" />
+    <ClCompile Include="SehWriteFloat.cpp" />
+    <ClCompile Include="SehWriteFloatAt.cpp" />
+    <ClCompile Include="SehWriteFloatRaw.cpp" />
+    <ClCompile Include="SehWriteU64.cpp" />
+    <ClCompile Include="SendGameCast.cpp" />
+    <ClCompile Include="SendGameKey.cpp" />
+    <ClCompile Include="SendGameMouse.cpp" />
+    <ClCompile Include="SpeciesNames.cpp" />
+    <ClCompile Include="StartCheatThread.cpp" />
+    <ClCompile Include="StopCheatThread.cpp" />
+    <ClCompile Include="ToHex.cpp" />
+    <ClCompile Include="TweakState.cpp" />
+    <ClCompile Include="VerifyDumpRva.cpp" />
+    <ClCompile Include="WriteStaticFloat.cpp" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>
