@@ -1,0 +1,24 @@
+[2026-12-27 16:31:01] [spy] PHYS LMB DOWN tSinceBite=no-bite phase=0
+[2026-12-27 16:31:01] [spy] PHYS LMB UP held=531ms tSinceBite=no-bite phase=0
+[2026-12-27 16:31:50] [spy] PHYS LMB DOWN tSinceBite=no-bite phase=0
+[2026-12-27 16:31:50] [spy] PHYS LMB UP held=47ms tSinceBite=no-bite phase=0
+[2026-12-27 16:31:54] [spy] PHYS LMB DOWN tSinceBite=no-bite phase=0
+[2026-12-27 16:31:57] [spy] PHYS LMB UP held=3609ms tSinceBite=no-bite phase=0
+[2026-12-27 16:32:00] [spy] PHYS LMB DOWN tSinceBite=no-bite phase=0
+[2026-12-27 16:32:00] [spy] PHYS LMB UP held=204ms tSinceBite=no-bite phase=0
+[2026-12-27 16:32:29] [spy] PHYS LMB DOWN tSinceBite=no-bite phase=0
+[2026-12-27 16:32:30] [spy] PHYS LMB UP held=297ms tSinceBite=no-bite phase=0
+[2026-12-27 16:32:30] [spy] PHYS LMB DOWN tSinceBite=no-bite phase=0
+[2026-12-27 16:32:31] [spy] PHYS LMB UP held=532ms tSinceBite=no-bite phase=0
+[2026-12-27 16:32:32] [spy] PHYS LMB DOWN tSinceBite=no-bite phase=0
+[2026-12-27 16:32:34] [spy] PHYS LMB UP held=1922ms tSinceBite=no-bite phase=0
+[2026-12-27 16:32:34] [spy] PHYS LMB DOWN tSinceBite=no-bite phase=0
+[2026-12-27 16:32:34] [spy] PHYS LMB UP held=93ms tSinceBite=no-bite phase=0
+[2026-12-27 16:33:01] [spy] PHYS LMB DOWN tSinceBite=no-bite phase=0
+[2026-12-27 16:33:05] [spy] PHYS LMB UP held=3906ms tSinceBite=no-bite phase=0
+[2026-12-27 16:33:07] [cal] B: 50=1 78=0 80=0 90=1 91=0 92=0 110=1 188=1 1D0=1 | P+: 98 108 138 148 150 158 178 180 198 1A0 1A8 1B0 1D8 | f60=242.13 f74=265.73 f7C=7.44 f240=0.47 f64=0.00 f170=0.00
+[2026-12-27 16:33:08] [cal] B: 50=1 78=0 80=0 90=1 91=0 92=0 110=1 188=1 1D0=1 | P+: 98 108 148 150 158 178 180 198 1A0 1A8 1B0 1D8 | f60=242.13 f74=265.73 f7C=7.44 f240=0.42 f64=0.00 f170=0.00
+[2026-12-27 16:33:09] [spy] PHYS LMB DOWN tSinceBite=no-bite phase=0
+[2026-12-27 16:33:10] [spy] PHYS LMB UP held=94ms tSinceBite=no-bite phase=0
+[2026-12-27 16:33:10] [spy] PHYS LMB DOWN tSinceBite=no-bite phase=0
+[2026-12-27 16:33:10] [spy] PHYS LMB UP held=78ms tSinceBite=no-bite phase=0
