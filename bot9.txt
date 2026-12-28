@@ -1,0 +1,12 @@
+[2026-12-28 16:13:34] [auto] CAST: SHIFT+LMB down, charging 1000 ms
+[2026-12-28 16:13:35] [auto] CAST released: rig flying to water
+[2026-12-28 16:13:35] [bite] rig in water
+[2026-12-28 16:13:52] [bite] BITE (0x120)
+[2026-12-28 16:13:52] [auto] HOOK-HOLD: LMB DOWN (instant) at pulse age=140ms
+[2026-12-28 16:13:58] [bite] MISS timeout
+[2026-12-28 16:13:58] [auto] HOOK-HOLD UP: window closed after full pull (held 6000ms)
+[2026-12-28 16:13:58] [auto] RETRIEVE: pulling rig back after failed hookset
+[2026-12-28 16:14:00] [auto] RETRIEVE done: rig out, recasting
+[2026-12-28 16:14:20] [bite] no-bite 45s -> recast
+[2026-12-28 16:14:21] [auto] RETRIEVE: pulling rig back after failed hookset
+[2026-12-28 16:14:23] [auto] RETRIEVE done: rig out, recasting
